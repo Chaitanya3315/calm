@@ -8,10 +8,11 @@ Needs Android 8 or newer on a 64-bit phone, which is nearly every phone from the
 
 ## What it does
 
-- **Focus.** Start deep work, choose which apps may stay open, and the rest are blocked until you finish.
+- **Focus.** Start deep work, choose which apps to block, and they stay shut until you finish.
 - **Limits.** Give an app some minutes a day. They refill after you sleep.
 - **Sleep and schedules.** Block apps at set times, or for a while after you wake up. On Android 15 and newer it can also turn the screen grey and silence the phone.
 - **Websites.** Keep the sites you choose closed in Chrome.
+- **Widgets.** Start focus, and see your time left, from the home screen.
 - **Today.** See your screen time, how often you unlocked the phone, and how often you reached for something blocked.
 - **League.** Up to 100 points a day for deep work, less screen time than your usual, sleep, and limits you kept. Everyone starts again on Monday.
 
